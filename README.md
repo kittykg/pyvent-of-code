@@ -1,5 +1,7 @@
 # Pyvent of Code
 
+**2026**: LLM code gen detox season. Will try with Prolog too!
+
 **2025**: PhD thesis season (ddl on Jan 6th 🙃) so Python only to start with...
 
 **2024**: Trying to get solution fast so I beat my friends in our private leader board. Also realised using python to check for correct answer and actually parse input for Prolog works pretty well lol.
@@ -7,6 +9,15 @@
 **2022 & 2023**: Lazy ass me can't bother to write Prolog and actually want to finish advent of code for once (cri). Maybe will do more Prolog, check my [ADVOCad0](https://github.com/kittykg/ADVOCadO).
 
 ## Status
+
+### 2026
+
+LETS GOOOO
+
+Language                                                  | Progress | Bar
+--------------------------------------------------------- | -------- | --------------------------------------------
+Python                                                    | 1 / 12  | ![2026-python](https://geps.dev/progress/8/)
+Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 0 / 12   | ![2026-prolog](https://geps.dev/progress/0/)
 
 ### 2025
 
