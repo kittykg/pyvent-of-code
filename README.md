@@ -16,8 +16,8 @@ LETS GOOOO
 
 Language                                                  | Progress | Bar
 --------------------------------------------------------- | -------- | --------------------------------------------
-Python                                                    | 1 / 12  | ![2026-python](https://geps.dev/progress/8/)
-Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 0 / 12   | ![2026-prolog](https://geps.dev/progress/0/)
+Python                                                    | 2 / 12   | ![2026-python](https://geps.dev/progress/12/)
+Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 2 / 12   | ![2026-prolog](https://geps.dev/progress/12/)
 
 ### 2025
 
