@@ -12,11 +12,11 @@
 
 ### 2026
 
-LETS GOOOO
+LETS GOOOO (not day 3 for prolog lul)
 
 Language                                                  | Progress | Bar
 --------------------------------------------------------- | -------- | --------------------------------------------
-Python                                                    | 2 / 12   | ![2026-python](https://geps.dev/progress/12/)
+Python                                                    | 3 / 12   | ![2026-python](https://geps.dev/progress/25/)
 Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 2 / 12   | ![2026-prolog](https://geps.dev/progress/12/)
 
 ### 2025
