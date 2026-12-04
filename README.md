@@ -4,9 +4,13 @@
 
 **2025**: PhD thesis season (ddl on Jan 6th 🙃) so Python only to start with...
 
-**2024**: Trying to get solution fast so I beat my friends in our private leader board. Also realised using python to check for correct answer and actually parse input for Prolog works pretty well lol.
+**2024**: Trying to get solution fast so I beat my friends in our private leader
+board. Also realised using python to check for correct answer and actually parse
+input for Prolog works pretty well lol.
 
-**2022 & 2023**: Lazy ass me can't bother to write Prolog and actually want to finish advent of code for once (cri). Maybe will do more Prolog, check my [ADVOCad0](https://github.com/kittykg/ADVOCadO).
+**2022 & 2023**: Lazy ass me can't bother to write Prolog and actually want to
+finish advent of code for once (cri). Maybe will do more Prolog, check my
+[ADVOCad0](https://github.com/kittykg/ADVOCadO).
 
 ## Status
 
@@ -16,8 +20,12 @@ LETS GOOOO (not day 3 for prolog lul)
 
 Language                                                  | Progress | Bar
 --------------------------------------------------------- | -------- | --------------------------------------------
-Python                                                    | 3 / 12   | ![2026-python](https://geps.dev/progress/25/)
-Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 2 / 12   | ![2026-prolog](https://geps.dev/progress/12/)
+Python                                                    | 4 / 12   | ![2026-python](https://geps.dev/progress/33/)
+Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 2.5 / 12 | ![2026-prolog](https://geps.dev/progress/21/)
+
+Python notes:
+
+- If I ever feel like it I will tidy up my day 4 solution lol
 
 ### 2025
 
@@ -43,11 +51,13 @@ Prolog Notes:
 
 - Day 6 part 2 takes 2.5 hrs to run lol
 
-- Day 7 takes in total 14.8 s to run (compared to combinatorial python's 19.1s POG)
+- Day 7 takes in total 14.8 s to run (compared to combinatorial python's 19.1s
+  POG)
 
 - Not happening
 
-  - Day 9 -- I did too much mutation in python, don't think it will translate well in Prolog 🥲
+  - Day 9 -- I did too much mutation in python, don't think it will translate
+    well in Prolog 🥲
 
   - Day 15 -- 2D array moving boxes? NOPE 🙃
 
