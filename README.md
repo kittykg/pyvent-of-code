@@ -20,8 +20,8 @@ LETS GOOOO (not day 3 for prolog lul)
 
 Language                                                  | Progress | Bar
 --------------------------------------------------------- | -------- | --------------------------------------------
-Python                                                    | 4 / 12   | ![2026-python](https://geps.dev/progress/33/)
-Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 2.5 / 12 | ![2026-prolog](https://geps.dev/progress/21/)
+Python                                                    | 5 / 12   | ![2026-python](https://geps.dev/progress/42/)
+Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 3.5 / 12 | ![2026-prolog](https://geps.dev/progress/29/)
 
 Python notes:
 
