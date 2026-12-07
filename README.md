@@ -20,10 +20,12 @@ LETS GOOOO (not day 3 for prolog lul)
 
 Language                                                  | Progress | Bar
 --------------------------------------------------------- | -------- | --------------------------------------------
-Python                                                    | 6 / 12   | ![2026-python](https://geps.dev/progress/50/)
-Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 3.5 / 12 | ![2026-prolog](https://geps.dev/progress/29/)
+Python                                                    | 6.5 / 12 | ![2026-python](https://geps.dev/progress/54/)
+Prolog at [ADVOCad0](https://github.com/kittykg/ADVOCadO) | 4 / 12   | ![2026-prolog](https://geps.dev/progress/33/)
 
 Python notes:
+
+- Day 7 confused pikachu
 
 - I did day 6 with math lol (and screw you shortest_path length offset by 1
   making my math wrong and led me to debug for hours)
